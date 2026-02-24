@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220095529_added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\services\\geodatasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\services\\geodatasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\services\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\services\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\models\\area.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\area.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\interface\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\interface\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\exceptionmiddleware\\exceptmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\exceptionmiddleware\\exceptmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\helper\\apierror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\helper\\apierror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\helper\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\helper\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\interface\\igeodataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\interface\\igeodataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\mapper\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\mapper\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\dtos\\fetchbranchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\fetchbranchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\dtos\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\services\\geoapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\services\\geoapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\controllers\\geocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\controllers\\geocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\dtos\\statedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\statedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\dtos\\coutrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\coutrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\interface\\igeoapiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\interface\\igeoapiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\location management service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\location management service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend (2)\\loanapplication-backend\\location management service\\location management service\\models\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220090809_areaiddeleted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260215083034_locationdone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 124,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260220095529_added.cs",
+              "DocumentMoniker": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220095529_added.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220095529_added.cs",
+              "ToolTip": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220095529_added.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220095529_added.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:55:29.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BranchService.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\BranchService.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Services\\BranchService.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\BranchService.cs",
+              "RelativeToolTip": "Location Management Service\\Services\\BranchService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:51:16.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Area.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Area.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\Area.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Area.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\Area.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:38:14.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\City.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\City.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\City.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:38:04.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GeoDataSevice.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoDataSevice.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Services\\GeoDataSevice.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoDataSevice.cs",
+              "RelativeToolTip": "Location Management Service\\Services\\GeoDataSevice.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv18AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:09:49.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\appsettings.json",
+              "RelativeDocumentMoniker": "Location Management Service\\appsettings.json",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\appsettings.json",
+              "RelativeToolTip": "Location Management Service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-15T07:30:58.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBranchService.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IBranchService.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Interface\\IBranchService.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IBranchService.cs",
+              "RelativeToolTip": "Location Management Service\\Interface\\IBranchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:41:29.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260220090809_areaiddeleted.cs",
+              "DocumentMoniker": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220090809_areaiddeleted.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220090809_areaiddeleted.cs",
+              "ToolTip": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220090809_areaiddeleted.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260220090809_areaiddeleted.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:08:09.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\Branch.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Branch.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:44:47.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Controllers\\BranchController.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "Location Management Service\\Controllers\\BranchController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:58:29.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Program.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Program.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Program.cs",
+              "RelativeToolTip": "Location Management Service\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:29:25.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Location Management Service\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:03:05.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "Location Management Service\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:02:03.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiError.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Helper\\ApiError.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Helper\\ApiError.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Helper\\ApiError.cs",
+              "RelativeToolTip": "Location Management Service\\Helper\\ApiError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:58:56.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExceptMiddleware.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\ExceptionMiddleware\\ExceptMiddleware.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\ExceptionMiddleware\\ExceptMiddleware.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\ExceptionMiddleware\\ExceptMiddleware.cs",
+              "RelativeToolTip": "Location Management Service\\ExceptionMiddleware\\ExceptMiddleware.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:00:44.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Helper\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Helper\\ApiResponse.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Helper\\ApiResponse.cs",
+              "RelativeToolTip": "Location Management Service\\Helper\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:59:09.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IGeoDataService.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IGeoDataService.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Interface\\IGeoDataService.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IGeoDataService.cs",
+              "RelativeToolTip": "Location Management Service\\Interface\\IGeoDataService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:06:09.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FetchBranchDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\FetchBranchDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\FetchBranchDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\FetchBranchDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\FetchBranchDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA5wA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:44:38.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MapperConfig.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Mapper\\MapperConfig.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Mapper\\MapperConfig.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Mapper\\MapperConfig.cs",
+              "RelativeToolTip": "Location Management Service\\Mapper\\MapperConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:46:57.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BranchDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\BranchDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\BranchDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\BranchDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\BranchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:42:40.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StateDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\StateDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\StateDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\StateDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\StateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:35:10.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GeoApiService.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoApiService.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Services\\GeoApiService.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoApiService.cs",
+              "RelativeToolTip": "Location Management Service\\Services\\GeoApiService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:34:09.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GeoController.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\GeoController.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Controllers\\GeoController.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\GeoController.cs",
+              "RelativeToolTip": "Location Management Service\\Controllers\\GeoController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:18:54.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CoutryDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CoutryDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\CoutryDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CoutryDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\CoutryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:34:57.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CityDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\CityDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\CityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:35:23.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IGeoApiServices.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IGeoApiServices.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Interface\\IGeoApiServices.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Interface\\IGeoApiServices.cs",
+              "RelativeToolTip": "Location Management Service\\Interface\\IGeoApiServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:32:15.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Location Management Service\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:27:55.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Country.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\Country.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\Country.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:37:46.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Location Management Service.csproj",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Location Management Service.csproj",
+              "RelativeDocumentMoniker": "Location Management Service\\Location Management Service.csproj",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Location Management Service.csproj",
+              "RelativeToolTip": "Location Management Service\\Location Management Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T07:25:11.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260215083034_locationdone.cs",
+              "DocumentMoniker": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260215083034_locationdone.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260215083034_locationdone.cs",
+              "ToolTip": "C:\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260215083034_locationdone.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\Shivam\\source\\repos\\Location Management Service\\Location Management Service\\Migrations\\20260215083034_locationdone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:30:34.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\State.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\State.cs",
+              "ToolTip": "C:\\LoanApplication-Backend (2)\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\State.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\State.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:37:54.412Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

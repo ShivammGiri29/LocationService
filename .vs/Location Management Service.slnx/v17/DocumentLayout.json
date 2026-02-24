@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LoanApplication-Backend\\Location Management Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\services\\geodatasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\services\\geodatasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\services\\geoapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\services\\geoapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\dtos\\cityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\dtos\\cityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\controllers\\geocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\controllers\\geocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|c:\\loanapplication-backend\\location management service\\location management service\\migrations\\20260221183238_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEB356D-24C6-D76F-F208-90F1BBE07B4D}|Location Management Service\\Location Management Service.csproj|solutionrelative:location management service\\migrations\\20260221183238_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 286,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CityResponseDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityResponseDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\CityResponseDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityResponseDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\CityResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:55:46.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GeoApiService.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoApiService.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Services\\GeoApiService.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoApiService.cs",
+              "RelativeToolTip": "Location Management Service\\Services\\GeoApiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:29:53.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityDto.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityDto.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\DTOs\\CityDto.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\DTOs\\CityDto.cs",
+              "RelativeToolTip": "Location Management Service\\DTOs\\CityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:35:09.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeoDataSevice.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoDataSevice.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Services\\GeoDataSevice.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Services\\GeoDataSevice.cs",
+              "RelativeToolTip": "Location Management Service\\Services\\GeoDataSevice.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAqwIoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:30:08.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Models\\City.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Models\\City.cs",
+              "RelativeToolTip": "Location Management Service\\Models\\City.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:29:28.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeoController.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\GeoController.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Controllers\\GeoController.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Controllers\\GeoController.cs",
+              "RelativeToolTip": "Location Management Service\\Controllers\\GeoController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwv0EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:28:49.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Program.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Program.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Program.cs",
+              "RelativeToolTip": "Location Management Service\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDEAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:54:20.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260221183238_InitialCommit.cs",
+              "DocumentMoniker": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Migrations\\20260221183238_InitialCommit.cs",
+              "RelativeDocumentMoniker": "Location Management Service\\Migrations\\20260221183238_InitialCommit.cs",
+              "ToolTip": "C:\\LoanApplication-Backend\\Location Management Service\\Location Management Service\\Migrations\\20260221183238_InitialCommit.cs",
+              "RelativeToolTip": "Location Management Service\\Migrations\\20260221183238_InitialCommit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T18:32:39.935Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 376,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
